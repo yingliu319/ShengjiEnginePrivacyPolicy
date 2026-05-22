@@ -220,9 +220,9 @@ announced in the App's release notes on the App Store.
 
 If you have any questions about this privacy policy, please contact:
 
-- **Developer:** [Your name or studio]
-- **Email:** [your-app-contact@example.com]
-- **Support page:** [Optional URL]
+- **Developer:** Ying Liu
+- **Email:** yliushengji@gmail.com
+- **Support page:** [[Optional URL]](https://github.com/yingliu319/ShengjiEnginePrivacyPolicy)
 
 ---
 
@@ -385,11 +385,7 @@ Apple 对 Game Center 身份信息的处理依据其自身隐私政策与服务�
 
 如对本隐私政策有任何疑问，请联系：
 
-- **开发者：** [姓名或工作室名称]
-- **邮箱：** [your-app-contact@example.com]
-- **支持页面：** [可选 URL]
+- **开发者：** 刘影
+- **邮箱：** yliushengji@gmail.com
+- **支持页面：** [[可选 URL]](https://github.com/yingliu319/ShengjiEnginePrivacyPolicy)
 
-
-# ShengjiEngine Support
-Please contact Ying Liu via yliushengji@gmail.com
-如有问题或反馈请联系Ying Liu: yliushengji@gmail.com
